@@ -391,18 +391,8 @@ hr {
 }
 
 /* Right-column intro block (home, about, tag pages) */
-.side-intro__photo {
-  width: 100%;
-  max-width: 15rem;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 18px;
-  border: 1px solid var(--rule);
-  margin-bottom: 1.4rem;
-}
-
 .side-intro p.side-intro__tagline {
-  margin: -0.35rem 0 1rem;
+  margin: 0.45rem 0 1.1rem;
   font-family: var(--font-mono);
   font-size: 0.8rem;
   letter-spacing: 0.02em;
